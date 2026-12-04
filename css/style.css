@@ -1,41 +1,973 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+/* =========================================
+   1990s — INTERNET ARCHIVE
+========================================= */
+
+:root {
+    --nineties-paper: #F1EBDD;
+    --nineties-blue: #A8B9C4;
+    --nineties-slate: #344653;
+    --nineties-beige: #C6B99F;
+    --nineties-dark: #292D30;
 }
 
-body {
-    font-family: Tahoma, Verdana, Arial, sans-serif;
-    background-color: #e8e6df;
-    color: #333;
+/* =========================================
+   90s INTRODUCTION
+========================================= */
+
+.intro90s {
+    background-color: var(--nineties-paper);
+    color: var(--nineties-dark);
+
+    padding: 70px 10%;
+    text-align: center;
+
+    border-top: 1px solid var(--nineties-beige);
+    border-bottom: 1px solid var(--nineties-beige);
 }
 
-a {
-    color: #000;
-    text-decoration: none;
+.intro90s h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: normal;
+
+    color: var(--nineties-slate);
+    margin-bottom: 25px;
 }
 
-header {
+.intro90s p {
+    font-family: Georgia, serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+
+    max-width: 700px;
+    margin: 12px auto;
+}
+
+/* =========================================
+   90s HISTORICAL ENTRIES
+========================================= */
+
+#first-site,
+#mosaic,
+#popularity,
+#late-90s {
+    background-color: var(--nineties-paper);
+    color: var(--nineties-dark);
+
+    padding: 65px 10%;
+    border-bottom: 1px solid var(--nineties-beige);
+}
+
+#first-site h2,
+#mosaic h2,
+#popularity h2,
+#late-90s h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    font-weight: normal;
+
+    color: var(--nineties-slate);
+    margin-bottom: 8px;
+}
+
+.year {
+    font-family: monospace;
+    font-size: 0.95rem;
+    letter-spacing: 2px;
+
+    color: #778994;
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   IMAGE AND TEXT LAYOUT
+========================================= */
+
+#first-site .split,
+#mosaic .split,
+#popularity .split,
+#late-90s .split {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 20px 40px;
-    background-color: #c0c0c0;
-    border-bottom: 2px solid #808080;
+    gap: 55px;
+
+    margin: 40px 0 65px;
 }
 
-.logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: #000080;
+/* Alternate image placement */
+
+#first-site .split:nth-of-type(even),
+#mosaic .split:nth-of-type(even),
+#popularity .split:nth-of-type(even),
+#late-90s .split:nth-of-type(even) {
+    flex-direction: row-reverse;
 }
 
-nav {
+/* =========================================
+   IMAGES
+========================================= */
+
+#first-site figure,
+#mosaic figure,
+#popularity figure,
+#late-90s figure {
+    flex: 1.2;
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+
+    background-color: #E4DDCE;
+    border: 1px solid var(--nineties-beige);
+    box-shadow: 4px 5px 0 rgba(52, 70, 83, 0.12);
+}
+
+#first-site img,
+#mosaic img,
+#popularity img,
+#late-90s img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 430px;
+
+    object-fit: contain;
+    background-color: #D8D5CE;
+}
+
+#first-site figcaption,
+#mosaic figcaption,
+#popularity figcaption,
+#late-90s figcaption {
+    font-family: monospace;
+    font-size: 0.75rem;
+    color: #626B70;
+
+    padding-top: 10px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+#first-site .text,
+#mosaic .text,
+#popularity .text,
+#late-90s .text {
+    flex: 1;
+    min-width: 0;
+}
+
+#first-site .text p,
+#mosaic .text p,
+#popularity .text p,
+#late-90s .text p {
+    font-family: Georgia, serif;
+    font-size: 1rem;
+    line-height: 1.9;
+
+    color: #42484B;
+    margin-bottom: 18px;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 768px) {
+
+    .intro90s {
+        padding: 45px 7%;
+    }
+
+    #first-site,
+    #mosaic,
+    #popularity,
+    #late-90s {
+        padding: 45px 7%;
+    }
+
+    #first-site .split,
+    #mosaic .split,
+    #popularity .split,
+    #late-90s .split {
+        flex-direction: column !important;
+        gap: 25px;
+        margin: 35px 0 50px;
+    }
+
+    #first-site figure,
+    #mosaic figure,
+    #popularity figure,
+    #late-90s figure {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   2000s — INTERNET ARCHIVE
+========================================= */
+
+:root {
+    --two-thousands-pink: #F5EAF1;
+    --two-thousands-blue: #B8D8E8;
+    --two-thousands-lavender: #C9B5DC;
+    --two-thousands-denim: #647FAD;
+    --two-thousands-dark: #35354A;
+}
+
+/* =========================================
+   2000s INTRODUCTION
+========================================= */
+
+.intro2000s {
+    background-color: var(--two-thousands-pink);
+    color: var(--two-thousands-dark);
+
+    padding: 70px 10%;
+    text-align: center;
+
+    border-top: 2px solid var(--two-thousands-lavender);
+    border-bottom: 2px solid var(--two-thousands-lavender);
+}
+
+.intro2000s h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: normal;
+
+    color: var(--two-thousands-denim);
+    margin-bottom: 25px;
+}
+
+.intro2000s p {
+    font-family: Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+
+    max-width: 720px;
+    margin: 12px auto;
+}
+
+/* =========================================
+   2000s HISTORICAL ENTRIES
+========================================= */
+
+#dot-com-bubble,
+#napster,
+#msn,
+#myspace,
+#late-2000s {
+    background-color: var(--two-thousands-pink);
+    color: var(--two-thousands-dark);
+
+    padding: 65px 10%;
+    border-bottom: 1px solid var(--two-thousands-lavender);
+}
+
+#dot-com-bubble h2,
+#napster h2,
+#msn h2,
+#myspace h2,
+#late-2000s h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    font-weight: normal;
+
+    color: var(--two-thousands-denim);
+    margin-bottom: 8px;
+}
+
+#dot-com-bubble .year,
+#napster .year,
+#msn .year,
+#myspace .year,
+#late-2000s .year {
+    font-family: monospace;
+    font-size: 0.95rem;
+    letter-spacing: 2px;
+
+    color: #8C79A5;
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   IMAGE AND TEXT LAYOUT
+========================================= */
+
+#dot-com-bubble .split,
+#napster .split,
+#msn .split,
+#myspace .split,
+#late-2000s .split {
     display: flex;
-    gap: 20px;
+    align-items: center;
+    gap: 50px;
+
+    margin: 40px 0 65px;
 }
 
-nav a:hover {
-    color: #000080;
-    text-decoration: underline;
+/* Alternate image placement */
+
+#dot-com-bubble .split:nth-of-type(even),
+#napster .split:nth-of-type(even),
+#msn .split:nth-of-type(even),
+#myspace .split:nth-of-type(even),
+#late-2000s .split:nth-of-type(even) {
+    flex-direction: row-reverse;
+}
+
+/* =========================================
+   IMAGES
+========================================= */
+
+#dot-com-bubble figure,
+#napster figure,
+#msn figure,
+#myspace figure,
+#late-2000s figure {
+    flex: 1.2;
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+
+    background-color: #E8DCEB;
+    border: 1px solid var(--two-thousands-lavender);
+
+    box-shadow: 5px 5px 0 rgba(100, 127, 173, 0.15);
+}
+
+#dot-com-bubble img,
+#napster img,
+#msn img,
+#myspace img,
+#late-2000s img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 430px;
+
+    object-fit: contain;
+    background-color: #E2E5EC;
+}
+
+#dot-com-bubble figcaption,
+#napster figcaption,
+#msn figcaption,
+#myspace figcaption,
+#late-2000s figcaption {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    color: #77758A;
+
+    padding-top: 10px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+#dot-com-bubble .text,
+#napster .text,
+#msn .text,
+#myspace .text,
+#late-2000s .text {
+    flex: 1;
+    min-width: 0;
+}
+
+#dot-com-bubble .text p,
+#napster .text p,
+#msn .text p,
+#myspace .text p,
+#late-2000s .text p {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.9;
+
+    color: #505064;
+    margin-bottom: 18px;
+}
+
+/* =========================================
+   LATE 2000s — TWO IMAGE LAYOUT
+========================================= */
+
+#late-2000s .split:has(figure:nth-of-type(2)) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+    align-items: center;
+}
+
+#late-2000s .split:has(figure:nth-of-type(2)) .text {
+    grid-column: 1 / -1;
+    max-width: 850px;
+    margin: 10px auto 0;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 768px) {
+
+    .intro2000s {
+        padding: 45px 7%;
+    }
+
+    #dot-com-bubble,
+    #napster,
+    #msn,
+    #myspace,
+    #late-2000s {
+        padding: 45px 7%;
+    }
+
+    #dot-com-bubble .split,
+    #napster .split,
+    #msn .split,
+    #myspace .split,
+    #late-2000s .split {
+        display: flex;
+        flex-direction: column !important;
+        gap: 25px;
+        margin: 35px 0 50px;
+    }
+
+    #late-2000s .split:has(figure:nth-of-type(2)) {
+        display: flex;
+        flex-direction: column !important;
+    }
+
+    #dot-com-bubble figure,
+    #napster figure,
+    #msn figure,
+    #myspace figure,
+    #late-2000s figure {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   2010s — THE SOCIAL MEDIA ERA
+========================================= */
+
+:root {
+    --twenty-tens-paper: #F4E0EC;
+    --twenty-tens-pink: #D6B8BD;
+    --twenty-tens-blue: #788C9B;
+    --twenty-tens-dark: #35363D;
+    --twenty-tens-white: #FBF7F8;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.intro2010s {
+    background-color: var(--twenty-tens-paper);
+    color: var(--twenty-tens-dark);
+
+    padding: 85px 10%;
+    text-align: center;
+
+    border-top: 1px solid var(--twenty-tens-pink);
+    border-bottom: 1px solid var(--twenty-tens-pink);
+}
+
+.intro2010s h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+    font-weight: normal;
+    line-height: 1.2;
+
+    color: var(--twenty-tens-blue);
+    max-width: 850px;
+    margin: 0 auto 28px;
+}
+
+.intro2010s p {
+    font-family: Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.85;
+
+    max-width: 720px;
+    margin: 12px auto;
+    color: #55535A;
+}
+
+/* =========================================
+   MAGAZINE SECTION
+========================================= */
+
+#apps-and-vibe {
+    background-color: var(--twenty-tens-paper);
+    color: var(--twenty-tens-dark);
+
+    padding: 75px 9%;
+}
+
+/* Main editorial heading */
+
+#apps-and-vibe > h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    font-weight: normal;
+    line-height: 1.15;
+
+    color: var(--twenty-tens-dark);
+
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+
+#apps-and-vibe > .year {
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    color: var(--twenty-tens-blue);
+    margin-bottom: 65px;
+}
+
+/* =========================================
+   EDITORIAL IMAGE AND TEXT LAYOUT
+========================================= */
+
+#apps-and-vibe > .split {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: clamp(30px, 5vw, 75px);
+
+    margin: 0 0 75px;
+    padding-bottom: 65px;
+
+    border-bottom: 1px solid var(--twenty-tens-pink);
+}
+
+/* Alternate the composition */
+
+#apps-and-vibe > .split:nth-of-type(even) {
+    grid-template-columns: 0.85fr 1.15fr;
+}
+
+#apps-and-vibe > .split:nth-of-type(even) figure {
+    order: 2;
+}
+
+#apps-and-vibe > .split:nth-of-type(even) .text {
+    order: 1;
+}
+
+/* =========================================
+   IMAGE FRAMES
+========================================= */
+
+#apps-and-vibe figure {
+    min-width: 0;
+    margin: 0;
+    padding: 13px;
+
+    background-color: var(--twenty-tens-white);
+    border: 1px solid var(--twenty-tens-pink);
+
+    box-shadow: 0 8px 22px rgba(85, 65, 75, 0.08);
+}
+
+#apps-and-vibe figure a {
+    display: block;
+}
+
+#apps-and-vibe figure img {
+    display: block;
+    width: 100%;
+    height: 350px;
+
+    object-fit: contain;
+    background-color: #EEE9EB;
+}
+
+/* Different image heights for a magazine-like rhythm */
+
+#apps-and-vibe > .split:nth-of-type(3n + 1) figure img {
+    height: 310px;
+}
+
+#apps-and-vibe > .split:nth-of-type(3n + 2) figure img {
+    height: 390px;
+}
+
+#apps-and-vibe > .split:nth-of-type(3n) figure img {
+    height: 340px;
+}
+
+/* Image captions */
+
+#apps-and-vibe figcaption {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    line-height: 1.5;
+
+    color: var(--twenty-tens-blue);
+    padding: 12px 4px 2px;
+}
+
+/* =========================================
+   EDITORIAL TEXT
+========================================= */
+
+#apps-and-vibe .text {
+    min-width: 0;
+    max-width: 540px;
+}
+
+#apps-and-vibe .text p {
+    font-family: Arial, sans-serif;
+    font-size: 1.02rem;
+    line-height: 1.95;
+
+    color: #55535A;
+    margin-bottom: 18px;
+}
+
+/* =========================================
+   IMAGE HOVER EFFECT
+========================================= */
+
+#apps-and-vibe figure img {
+    transition: transform 0.35s ease;
+}
+
+#apps-and-vibe figure a:hover img {
+    transform: scale(1.015);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .intro2010s {
+        padding: 55px 7%;
+    }
+
+    #apps-and-vibe {
+        padding: 50px 7%;
+    }
+
+    #apps-and-vibe > .year {
+        margin-bottom: 40px;
+    }
+
+    #apps-and-vibe > .split,
+    #apps-and-vibe > .split:nth-of-type(even) {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+
+        margin-bottom: 45px;
+        padding-bottom: 45px;
+    }
+
+    #apps-and-vibe > .split:nth-of-type(even) figure,
+    #apps-and-vibe > .split:nth-of-type(even) .text {
+        order: initial;
+    }
+
+    #apps-and-vibe figure img,
+    #apps-and-vibe > .split:nth-of-type(3n + 1) figure img,
+    #apps-and-vibe > .split:nth-of-type(3n + 2) figure img,
+    #apps-and-vibe > .split:nth-of-type(3n) figure img {
+        height: auto;
+        max-height: 400px;
+    }
+
+    #apps-and-vibe .text {
+        max-width: none;
+    }
+}
+
+
+/* =========================================
+   2020s — THE INTELLIGENT WEB
+========================================= */
+
+:root {
+    --twenties-navy: #111827;
+    --twenties-panel: #252C45;
+    --twenties-violet: #8984E8;
+    --twenties-blue: #657CEB;
+    --twenties-light: #D9D8FF;
+    --twenties-text: #E5E7F0;
+    --twenties-muted: #A8AEC5;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.intro2020s {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 80% 15%,
+        rgba(137, 132, 232, 0.18), transparent 45%),
+        var(--twenties-navy);
+
+    color: var(--twenties-text);
+    text-align: center;
+    padding: 95px 10%;
+
+    border-top: 1px solid rgba(137, 132, 232, 0.4);
+    border-bottom: 1px solid rgba(137, 132, 232, 0.4);
+}
+
+.intro2020s h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.2rem, 4.5vw, 3.7rem);
+    font-weight: normal;
+    line-height: 1.2;
+
+    color: var(--twenties-light);
+    max-width: 900px;
+    margin: 0 auto 28px;
+}
+
+.intro2020s p {
+    font-family: Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.9;
+
+    color: var(--twenties-muted);
+    max-width: 750px;
+    margin: 13px auto;
+}
+
+/* =========================================
+   MAIN EDITORIAL SECTION
+========================================= */
+
+#evolution-2020s {
+    background-color: var(--twenties-navy);
+    color: var(--twenties-text);
+
+    padding: 85px 9%;
+}
+
+#evolution-2020s > h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.4rem, 5vw, 4.2rem);
+    font-weight: normal;
+    line-height: 1.15;
+
+    color: var(--twenties-light);
+    max-width: 850px;
+    margin-bottom: 18px;
+}
+
+#evolution-2020s > .year {
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    color: var(--twenties-violet);
+    margin-bottom: 65px;
+}
+
+/* =========================================
+   MAGAZINE LAYOUT
+========================================= */
+
+#evolution-2020s > .split {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+
+    gap: clamp(30px, 5vw, 75px);
+
+    margin-bottom: 75px;
+    padding-bottom: 65px;
+
+    border-bottom: 1px solid rgba(137, 132, 232, 0.22);
+}
+
+/* Alternate image and text positions */
+
+#evolution-2020s > .split:nth-of-type(even) {
+    grid-template-columns: 0.85fr 1.15fr;
+}
+
+#evolution-2020s > .split:nth-of-type(even) figure {
+    order: 2;
+}
+
+#evolution-2020s > .split:nth-of-type(even) .text {
+    order: 1;
+}
+
+/* =========================================
+   IMAGE FRAMES
+========================================= */
+
+#evolution-2020s figure {
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #252C45,
+        #191F35
+    );
+
+    border: 1px solid rgba(137, 132, 232, 0.5);
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 15px rgba(101, 124, 235, 0.12),
+        0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+#evolution-2020s figure a {
+    display: block;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+#evolution-2020s figure img {
+    display: block;
+    width: 100%;
+    height: 350px;
+
+    object-fit: contain;
+    background-color: #171D30;
+
+    transition: transform 0.4s ease,
+                filter 0.4s ease;
+}
+
+#evolution-2020s figure a:hover img {
+    transform: scale(1.025);
+    filter: brightness(1.08);
+}
+
+/* Different image sizes */
+
+#evolution-2020s > .split:nth-of-type(3n + 1) figure img {
+    height: 330px;
+}
+
+#evolution-2020s > .split:nth-of-type(3n + 2) figure img {
+    height: 400px;
+}
+
+#evolution-2020s > .split:nth-of-type(3n) figure img {
+    height: 350px;
+}
+
+/* Image captions */
+
+#evolution-2020s figcaption {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    line-height: 1.5;
+
+    color: var(--twenties-muted);
+    padding: 12px 4px 2px;
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+#evolution-2020s .text {
+    min-width: 0;
+    max-width: 550px;
+}
+
+#evolution-2020s .text p {
+    font-family: Arial, sans-serif;
+    font-size: 1.02rem;
+    line-height: 1.95;
+
+    color: var(--twenties-text);
+    margin-bottom: 18px;
+}
+
+/* =========================================
+   FINAL SECTION FOOTER
+========================================= */
+
+body > footer {
+    background-color: #0B1020;
+    color: var(--twenties-muted);
+
+    text-align: center;
+    padding: 30px 7%;
+
+    border-top: 1px solid rgba(137, 132, 232, 0.35);
+}
+
+body > footer p {
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .intro2020s {
+        padding: 60px 7%;
+    }
+
+    #evolution-2020s {
+        padding: 50px 7%;
+    }
+
+    #evolution-2020s > .year {
+        margin-bottom: 40px;
+    }
+
+    #evolution-2020s > .split,
+    #evolution-2020s > .split:nth-of-type(even) {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 25px;
+        margin-bottom: 45px;
+        padding-bottom: 45px;
+    }
+
+    #evolution-2020s > .split:nth-of-type(even) figure,
+    #evolution-2020s > .split:nth-of-type(even) .text {
+        order: initial;
+    }
+
+    #evolution-2020s figure img,
+    #evolution-2020s > .split:nth-of-type(3n + 1) figure img,
+    #evolution-2020s > .split:nth-of-type(3n + 2) figure img,
+    #evolution-2020s > .split:nth-of-type(3n) figure img {
+        height: auto;
+        max-height: 400px;
+    }
+
+    #evolution-2020s .text {
+        max-width: none;
+    }
 }

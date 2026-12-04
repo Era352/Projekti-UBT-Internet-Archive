@@ -1,7 +1,4 @@
 
-/* =========================================
-   1990s — INTERNET ARCHIVE
-========================================= */
 
 :root {
     --nineties-paper: #F1EBDD;
@@ -11,9 +8,7 @@
     --nineties-dark: #292D30;
 }
 
-/* =========================================
-   90s INTRODUCTION
-========================================= */
+/*-90s-*/
 
 .intro90s {
     background-color: var(--nineties-paper);
@@ -44,9 +39,7 @@
     margin: 12px auto;
 }
 
-/* =========================================
-   90s HISTORICAL ENTRIES
-========================================= */
+
 
 #first-site,
 #mosaic,
@@ -80,9 +73,6 @@
     margin-bottom: 30px;
 }
 
-/* =========================================
-   IMAGE AND TEXT LAYOUT
-========================================= */
 
 #first-site .split,
 #mosaic .split,
@@ -95,7 +85,7 @@
     margin: 40px 0 65px;
 }
 
-/* Alternate image placement */
+
 
 #first-site .split:nth-of-type(even),
 #mosaic .split:nth-of-type(even),
@@ -104,9 +94,7 @@
     flex-direction: row-reverse;
 }
 
-/* =========================================
-   IMAGES
-========================================= */
+
 
 #first-site figure,
 #mosaic figure,
@@ -147,9 +135,7 @@
     line-height: 1.5;
 }
 
-/* =========================================
-   TEXT
-========================================= */
+
 
 #first-site .text,
 #mosaic .text,
@@ -171,9 +157,7 @@
     margin-bottom: 18px;
 }
 
-/* =========================================
-   RESPONSIVE LAYOUT
-========================================= */
+
 
 @media (max-width: 768px) {
 
@@ -206,9 +190,7 @@
 }
 
 
-/* =========================================
-   2000s — INTERNET ARCHIVE
-========================================= */
+/*2000*/
 
 :root {
     --two-thousands-pink: #F5EAF1;
@@ -218,9 +200,7 @@
     --two-thousands-dark: #35354A;
 }
 
-/* =========================================
-   2000s INTRODUCTION
-========================================= */
+
 
 .intro2000s {
     background-color: var(--two-thousands-pink);
@@ -251,9 +231,7 @@
     margin: 12px auto;
 }
 
-/* =========================================
-   2000s HISTORICAL ENTRIES
-========================================= */
+
 
 #dot-com-bubble,
 #napster,
@@ -293,9 +271,6 @@
     margin-bottom: 30px;
 }
 
-/* =========================================
-   IMAGE AND TEXT LAYOUT
-========================================= */
 
 #dot-com-bubble .split,
 #napster .split,
@@ -309,7 +284,7 @@
     margin: 40px 0 65px;
 }
 
-/* Alternate image placement */
+
 
 #dot-com-bubble .split:nth-of-type(even),
 #napster .split:nth-of-type(even),
@@ -319,9 +294,7 @@
     flex-direction: row-reverse;
 }
 
-/* =========================================
-   IMAGES
-========================================= */
+
 
 #dot-com-bubble figure,
 #napster figure,
@@ -366,9 +339,7 @@
     line-height: 1.5;
 }
 
-/* =========================================
-   TEXT
-========================================= */
+
 
 #dot-com-bubble .text,
 #napster .text,
@@ -392,9 +363,7 @@
     margin-bottom: 18px;
 }
 
-/* =========================================
-   LATE 2000s — TWO IMAGE LAYOUT
-========================================= */
+
 
 #late-2000s .split:has(figure:nth-of-type(2)) {
     display: grid;
@@ -409,9 +378,6 @@
     margin: 10px auto 0;
 }
 
-/* =========================================
-   RESPONSIVE LAYOUT
-========================================= */
 
 @media (max-width: 768px) {
 
@@ -453,9 +419,7 @@
 }
 
 
-/* =========================================
-   2010s — THE SOCIAL MEDIA ERA
-========================================= */
+/*2010*/
 
 :root {
     --twenty-tens-paper: #F4E0EC;
@@ -465,9 +429,7 @@
     --twenty-tens-white: #FBF7F8;
 }
 
-/* =========================================
-   INTRODUCTION
-========================================= */
+
 
 .intro2010s {
     background-color: var(--twenty-tens-paper);
@@ -501,9 +463,7 @@
     color: #55535A;
 }
 
-/* =========================================
-   MAGAZINE SECTION
-========================================= */
+
 
 #apps-and-vibe {
     background-color: var(--twenty-tens-paper);
@@ -512,7 +472,7 @@
     padding: 75px 9%;
 }
 
-/* Main editorial heading */
+
 
 #apps-and-vibe > h2 {
     font-family: Georgia, serif;
@@ -536,9 +496,7 @@
     margin-bottom: 65px;
 }
 
-/* =========================================
-   EDITORIAL IMAGE AND TEXT LAYOUT
-========================================= */
+
 
 #apps-and-vibe > .split {
     display: grid;
@@ -552,7 +510,6 @@
     border-bottom: 1px solid var(--twenty-tens-pink);
 }
 
-/* Alternate the composition */
 
 #apps-and-vibe > .split:nth-of-type(even) {
     grid-template-columns: 0.85fr 1.15fr;
@@ -566,9 +523,7 @@
     order: 1;
 }
 
-/* =========================================
-   IMAGE FRAMES
-========================================= */
+
 
 #apps-and-vibe figure {
     min-width: 0;
@@ -594,7 +549,7 @@
     background-color: #EEE9EB;
 }
 
-/* Different image heights for a magazine-like rhythm */
+
 
 #apps-and-vibe > .split:nth-of-type(3n + 1) figure img {
     height: 310px;
@@ -619,9 +574,7 @@
     padding: 12px 4px 2px;
 }
 
-/* =========================================
-   EDITORIAL TEXT
-========================================= */
+
 
 #apps-and-vibe .text {
     min-width: 0;
@@ -649,9 +602,7 @@
     transform: scale(1.015);
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
+
 
 @media (max-width: 768px) {
 
@@ -697,9 +648,7 @@
 }
 
 
-/* =========================================
-   2020s — THE INTELLIGENT WEB
-========================================= */
+/* 2020s */
 
 :root {
     --twenties-navy: #111827;
@@ -711,9 +660,6 @@
     --twenties-muted: #A8AEC5;
 }
 
-/* =========================================
-   INTRODUCTION
-========================================= */
 
 .intro2020s {
     position: relative;
@@ -753,9 +699,7 @@
     margin: 13px auto;
 }
 
-/* =========================================
-   MAIN EDITORIAL SECTION
-========================================= */
+
 
 #evolution-2020s {
     background-color: var(--twenties-navy);
@@ -785,9 +729,7 @@
     margin-bottom: 65px;
 }
 
-/* =========================================
-   MAGAZINE LAYOUT
-========================================= */
+
 
 #evolution-2020s > .split {
     display: grid;
@@ -802,7 +744,6 @@
     border-bottom: 1px solid rgba(137, 132, 232, 0.22);
 }
 
-/* Alternate image and text positions */
 
 #evolution-2020s > .split:nth-of-type(even) {
     grid-template-columns: 0.85fr 1.15fr;
@@ -816,9 +757,6 @@
     order: 1;
 }
 
-/* =========================================
-   IMAGE FRAMES
-========================================= */
 
 #evolution-2020s figure {
     min-width: 0;
@@ -862,8 +800,6 @@
     filter: brightness(1.08);
 }
 
-/* Different image sizes */
-
 #evolution-2020s > .split:nth-of-type(3n + 1) figure img {
     height: 330px;
 }
@@ -876,7 +812,6 @@
     height: 350px;
 }
 
-/* Image captions */
 
 #evolution-2020s figcaption {
     font-family: Arial, sans-serif;
@@ -887,9 +822,7 @@
     padding: 12px 4px 2px;
 }
 
-/* =========================================
-   TEXT
-========================================= */
+
 
 #evolution-2020s .text {
     min-width: 0;
@@ -905,9 +838,7 @@
     margin-bottom: 18px;
 }
 
-/* =========================================
-   FINAL SECTION FOOTER
-========================================= */
+
 
 body > footer {
     background-color: #0B1020;
@@ -925,9 +856,7 @@ body > footer p {
     line-height: 1.7;
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
+
 
 @media (max-width: 768px) {
 

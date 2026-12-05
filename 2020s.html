@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <title>2020s</title>
+    <link rel="stylesheet" href="2020s.css">
+</head>
+<body>
+<header class="scale-intro" id="scale-intro">
+    <div class="scale-topbar">
+        <span class="scale-brand">SCALE TV</span>
+        <div class="scale-auth-links">
+            <!-- Placeholder links/slots for your colleague's login & register forms -->
+            <a href="#login-slot" class="auth-ghost">Login</a>
+            <a href="#register-slot" class="auth-solid">Register</a>
+        </div>
+    </div>
+
+    <div class="scale-hero">
+        <p class="scale-tag">2020 STREAMING ARCHIVE • WATCH TOGETHER AT HOME</p>
+        <h1>Scale Streaming.</h1>
+        <p class="scale-sub">
+            Late-night movie marathons, trending quarantine picks, and shared watchlists—all in one screen.
+        </p>
+        <div class="scale-actions">
+            <a href="#scale-movies" class="btn-watch">Watch Movies</a>
+            <a href="#register-slot" class="btn-secondary">Create Account</a>
+        </div>
+    </div>
+</header>
+
+<main class="scale-catalog" id="scale-movies">
+
+    <!-- 1. FEATURED HERO BANNER: MOST STREAMED RIGHT NOW -->
+    <section class="featured-banner">
+        <div class="banner-overlay">
+            <span class="top-badge">#1 MOST STREAMED TODAY</span>
+            <h2>Trinity</h2>
+            <p class="banner-meta">2026 • Thriller Series • Season 1 • 98% Match</p>
+            <p class="banner-desc">
+                The #1 global streaming phenomenon right now. When three strangers uncover a linked digital trail, every choice pulls them deeper into a high-stakes conspiracy.
+            </p>
+            <div class="banner-buttons">
+                <button type="button" class="btn-play" onclick="openPreview('Trinity (Season 1)', '2026 • #1 Global Series • Episode 1 ready to stream.')">▶ Watch Now</button>
+                <button type="button" class="btn-fav" onclick="toggleFavorite('Trinity', this)">+ Add to Favorites</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Status / Mini Player Bar -->
+    <div class="now-bar" id="nowBar">
+        Select any movie or series below to preview details or save to your list.
+    </div>
+
+    <!-- 2. ROW 1: TRENDING RIGHT NOW -->
+    <section class="movie-section">
+        <div class="row-head">
+            <h3>Trending Right Now</h3>
+            <span>Top picks this week</span>
+        </div>
+        <div class="cards-row">
+            <article class="media-card" onclick="openPreview('Spider-Man: Brand New Day', '2026 • Action / Adventure • Top 3 Worldwide')">
+                <div class="poster-box grad-1">
+                    <span class="pill-tag">TOP 10</span>
+                    <!-- Replace with <img src="your-image.jpg" alt="Spider-Man: Brand New Day"> -->
+                </div>
+                <h4>Spider-Man: Brand New Day</h4>
+                <p>Action • 2026</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('The Hunting Wives', '2026 • Drama Series • Trending in US & Europe')">
+                <div class="poster-box grad-2">
+                    <span class="pill-tag">TRENDING</span>
+                </div>
+                <h4>The Hunting Wives</h4>
+                <p>Drama Series • 2026</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('Steps', '2026 • Animated Fantasy • Hit new twist on Cinderella')">
+                <div class="poster-box grad-3">
+                    <span class="pill-tag">NEW HIT</span>
+                </div>
+                <h4>Steps</h4>
+                <p>Animation • 2026</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('The Rip', '2026 • Action Thriller • 136M+ Views')">
+                <div class="poster-box grad-4">
+                    <span class="pill-tag">POPULAR</span>
+                </div>
+                <h4>The Rip</h4>
+                <p>Thriller • 2026</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 3. ROW 2: RECOMMENDED / MUST-WATCH SERIES -->
+    <section class="movie-section">
+        <div class="row-head">
+            <h3>Recommended &amp; Must-Watch Series</h3>
+            <span>Critics &amp; fan favorites</span>
+        </div>
+        <div class="cards-row">
+            <article class="media-card" onclick="openPreview('His & Hers', '2026 • Mystery Series • 104M+ Views')">
+                <div class="poster-box grad-5">
+                    <span class="pill-tag">MUST WATCH</span>
+                </div>
+                <h4>His &amp; Hers</h4>
+                <p>Mystery • Limited Series</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('Pride and Prejudice (2026)', '2026 • Period Drama • 6 Episodes')">
+                <div class="poster-box grad-6">
+                    <span class="pill-tag">NEW SERIES</span>
+                </div>
+                <h4>Pride and Prejudice</h4>
+                <p>Period Drama • 2026</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('From', 'Sci-Fi Horror • Multi-Season Binge')">
+                <div class="poster-box grad-7">
+                    <span class="pill-tag">97% MATCH</span>
+                </div>
+                <h4>From</h4>
+                <p>Sci-Fi Horror • Series</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('ONE PIECE', 'Live-Action Adventure • Fan Favorite')">
+                <div class="poster-box grad-8">
+                    <span class="pill-tag">FAN PICK</span>
+                </div>
+                <h4>ONE PIECE</h4>
+                <p>Adventure • Series</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 4. ROW 3: DECEMBER FESTIVE & HOLIDAY COLLECTION -->
+    <section class="movie-section festive-section">
+        <div class="row-head">
+            <h3>December Holiday &amp; Festive Picks</h3>
+            <span>Cozy winter &amp; Christmas favorites</span>
+        </div>
+        <div class="cards-row">
+            <article class="media-card" onclick="openPreview('In a Holidaze', '2026 • Holiday Rom-Com • #1 Festive Movie')">
+                <div class="poster-box fest-1">
+                    <span class="pill-tag">HOLIDAY #1</span>
+                </div>
+                <h4>In a Holidaze</h4>
+                <p>Holiday Romance • 2026</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('The Man With the Bag', '2026 • Christmas Action Comedy • Arnold Schwarzenegger & Alan Ritchson')">
+                <div class="poster-box fest-2">
+                    <span class="pill-tag">NEW FESTIVE</span>
+                </div>
+                <h4>The Man With the Bag</h4>
+                <p>Holiday Comedy • 2026</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('Guarding Stars', '2026 • Cozy Holiday Romance • Jared Padalecki & Leighton Meester')">
+                <div class="poster-box fest-3">
+                    <span class="pill-tag">DECEMBER PICK</span>
+                </div>
+                <h4>Guarding Stars</h4>
+                <p>Festive Rom-Com • 2026</p>
+            </article>
+
+            <article class="media-card" onclick="openPreview('The Grinch', 'Holiday Classic • Family Favorite Every December')">
+                <div class="poster-box fest-4">
+                    <span class="pill-tag">CLASSIC</span>
+                </div>
+                <h4>The Grinch</h4>
+                <p>Family • Holiday Classic</p>
+            </article>
+        </div>
+    </section>
+
+</main>
+</body>
+</html>

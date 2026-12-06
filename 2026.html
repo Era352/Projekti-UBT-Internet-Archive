@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOOK — Architectural Living & Spatial AI (2026)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="2026.css">
+    <script src="2026.js" defer></script>
+</head>
+<body>
+
+    <main class="view-screen is-active" id="viewIntro">
+        <div class="intro-split">
+            <section class="intro-visual" aria-label="Architectural living space">
+                <img src="5.jpg" alt="Warm walnut grid wall, round mirror, travertine curved seating, and round wood table" />
+                <div class="visual-caption">
+                    <span>ARCHIVE EDITION // 2026</span>
+                    <span>SPATIAL LIVING STUDIO</span>
+                </div>
+            </section>
+
+            <section class="intro-content">
+                <header class="intro-header">
+                    <span class="studio-mark">NOOK</span>
+                    <span class="edition-tag">COLLECTION 01 — 2026</span>
+                </header>
+
+                <div class="intro-body">
+                    <p class="eyebrow">BESPOKE ARCHITECTURE &amp; FORM</p>
+                    <h1>Furniture shaped around the quiet rhythm of your space.</h1>
+                    <p class="lead">
+                        Explore our 2026 studio collection, step inside our craft, or let our spatial assistant compose a room tailored to the proportions of your home.
+                    </p>
+
+                    <button type="button" class="enter-trigger" id="enterBtn">
+                        <span class="trigger-label">Enter the Collection</span>
+                        <span class="trigger-line"></span>
+                        <span class="trigger-arrow">→</span>
+                    </button>
+                </div>
+
+                <footer class="intro-footer">
+                    <span>01 / INTRODUCTION</span>
+                    <span>TAILORED FOR APARTMENT &amp; HOUSE</span>
+                </footer>
+            </section>
+        </div>
+    </main>
+
+    <!-- 2 and 2b -->
+    <section class="view-screen collection-stage" id="viewCollection" aria-label="2026 Furniture Collection">
+        
+        <div class="collection-backdrop">
+            <img src="21.jpg" alt="Arched plaster alcoves with sculpted walnut wall-mounted tables and olive velvet chairs" />
+            <div class="backdrop-vignette"></div>
+        </div>
+
+        <header class="stage-topbar">
+            <button type="button" class="studio-mark-btn" id="backToIntroBtn">NOOK</button>
+
+            <div class="top-actions">
+                <span class="hover-hint" id="hoverHint">Hover to preview · Click to lock</span>
+                <button type="button" class="work-trigger" id="workTrigger">
+                    <span class="work-trigger-dot"></span>
+                    <span id="workTriggerLabel">Our Work — 2B</span>
+                    <span class="work-trigger-arrow">↗</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- PAGE 2 LAYER -->
+        <div class="page-two-overlay" id="pageTwoLayer">
+            <div class="piece-title-block">
+                <span class="piece-code">SERIES 01 // ARCHED CANTILEVER</span>
+                <h2>Vespera Wall Console &amp; Pair</h2>
+                <p class="piece-price">\$3,480 &nbsp;·&nbsp; Made to architectural order</p>
+            </div>
+
+            <aside class="piece-curiosity-note">
+                <p class="note-kicker">STRUCTURAL DETAIL</p>
+                <p>
+                    Steam-bent American walnut rises seamlessly from the floor plane into a floating alcove—leaving zero floor footprint beneath the table edge.
+                </p>
+            </aside>
+
+            <footer class="stage-bottom-bar">
+                <div class="progress-track">
+                    <span class="progress-fill"></span>
+                </div>
+                <button type="button" class="enter-trigger light-trigger" id="toStylesBtn">
+                    <span class="trigger-label">Curated Styles</span>
+                    <span class="trigger-line"></span>
+                    <span class="trigger-arrow">→</span>
+                </button>
+            </footer>
+        </div>
+
+        <!-- PAGE 2B LAYER -->
+        <div class="page-twob-drawer" id="pageTwoB" aria-hidden="true">
+            <div class="twob-inner">
+                <div class="twob-header-row">
+                    <div>
+                        <p class="eyebrow">02B // STUDIO WORK &amp; MATERIALITY</p>
+                        <h2>Designed as an edition of one, built by our studio team.</h2>
+                    </div>
+                    <p class="twob-intro-copy">
+                        Every silhouette in our 2026 release begins as raw timber, hand-troweled lime plaster, and brushed bronze—engineered to adapt cleanly to both compact apartments and open residences.
+                    </p>
+                </div>
+
+                <div class="staggered-columns">
+                    <!-- Column 1 -->
+                    <article class="stagger-col col-one">
+                        <div class="stagger-card">
+                            <img src="13.jpg" alt="Shoji screen, hanging scroll, and sculpted dark wood pedestal in warm light" />
+                        </div>
+                        <div class="stagger-text">
+                            <span class="stagger-index">I. SCULPTED MASS</span>
+                            <h3>Monolith Relief Console</h3>
+                            <p>
+                                Hand-carved basalt discs support a hammered copper slab beneath acoustic lime-plaster drapery—balancing weight against visual stillness.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Column 2 (22.jpg fitted to frame) -->
+                    <article class="stagger-col col-two">
+                        <div class="stagger-text top-note">
+                            <span class="stagger-index">II. JOINERY &amp; CURVE</span>
+                            <h3>Continuous Grain Bending</h3>
+                            <p>
+                                Instead of visible brackets or heavy legs, our team laminates seven thin veneers over custom forms so each table flows out of the wall itself.
+                            </p>
+                        </div>
+                        <div class="stagger-card fit-center">
+                            <img src="22.jpg" alt="Sculpted walnut low table with organic pebble-shaped pedestal base" />
+                        </div>
+                    </article>
+
+                    <!-- Column 3 -->
+                    <article class="stagger-col col-three">
+                        <div class="stagger-card tall">
+                            <img src="15.jpg" alt="Curved walnut armchair and organic wood mirror against dark timber paneling" />
+                        </div>
+                        <div class="stagger-text">
+                            <span class="stagger-index">III. SCULPTED SEATING</span>
+                            <h3>Curved Walnut Armchair</h3>
+                            <p>
+                                Hand-shaped solid walnut meets warm suede upholstery—designed to echo natural curves while keeping compact spaces visually open.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIEW 3: CURATED STYLES (Alternating Editorial Showcase) -->
+    <section class="view-screen styles-stage" id="viewStyles" aria-label="Curated Architectural Styles">
+        <header class="styles-topbar">
+            <button type="button" class="studio-mark-btn dark" id="stylesToIntroBtn">NOOK</button>
+
+            <nav class="styles-nav-cluster" aria-label="View navigation">
+                <button type="button" class="nav-pill-btn" id="backToCollectionBtn">← 02 Collection</button>
+                <span class="nav-divider">/</span>
+                <span class="nav-current">03 Curated Styles</span>
+            </nav>
+        </header>
+
+        <div class="styles-showcase-wrap">
+            <!-- Row 1: Image Left, Text Right -->
+            <article class="style-zigzag-row">
+                <div class="zigzag-media">
+                    <img src="22.jpg" alt="Hearth style interior with sculpted stone and warm plaster" />
+                </div>
+                <div class="zigzag-copy">
+                    <span class="stagger-index">01 // HEARTH STYLE</span>
+                    <h3>Grounded Shelter &amp; Stone</h3>
+                    <p>
+                        Built around tactile lime plaster, raw basalt, and warm ambient light—creating spaces that feel protective, intimate, and anchored without visual clutter.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Row 2: Text Left, Image Right -->
+            <article class="style-zigzag-row is-reversed">
+                <div class="zigzag-media">
+                    <img src="21.jpg" alt="Japandi interior with curved walnut joinery and calm negative space" />
+                </div>
+                <div class="zigzag-copy">
+                    <span class="stagger-index">02 // JAPANDI</span>
+                    <h3>Calm Restraint &amp; Organic Grain</h3>
+                    <p>
+                        Balances Japanese spatial stillness with Scandinavian function—favoring low silhouettes, continuous wood curves, and unhurried negative space.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Row 3: Image Left, Text Right -->
+            <article class="style-zigzag-row">
+                <div class="zigzag-media">
+                    <img src="5.jpg" alt="Warm Minimalism interior with walnut, travertine, and bronze" />
+                </div>
+                <div class="zigzag-copy">
+                    <span class="stagger-index">03 // WARM MINIMALISM</span>
+                    <h3>Quiet Proportion &amp; Material Honesty</h3>
+                    <p>
+                        Strips away excess ornament so solid walnut, honed travertine, and brushed bronze carry the room through shadow and silhouette alone.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Clean Bottom Transition to View 4 -->
+            <footer class="styles-bottom-bar">
+                <span>03 / CURATED STYLES</span>
+                <button type="button" class="enter-trigger compact" id="toStylistBtn">
+                    <span class="trigger-label">AI Spatial Stylist</span>
+                    <span class="trigger-line"></span>
+                    <span class="trigger-arrow">→</span>
+                </button>
+            </footer>
+        </div>
+    </section>
+
+    <!-- VIEW 4: AI SPATIAL STYLIST (Idea B: Two-Step Brief -> Wide AI Canvas) -->
+    <section class="view-screen stylist-stage" id="viewStylist" aria-label="AI Spatial Stylist">
+        <header class="styles-topbar">
+            <button type="button" class="studio-mark-btn dark" id="stylistToIntroBtn">NOOK</button>
+
+            <nav class="styles-nav-cluster" aria-label="View navigation">
+                <button type="button" class="nav-pill-btn" id="backToStylesBtn">← 03 Curated Styles</button>
+                <span class="nav-divider">/</span>
+                <span class="nav-current">04 AI Spatial Stylist</span>
+            </nav>
+        </header>
+
+        <!-- STEP 1: Architectural Frame + Apartment/House Info + Bottom Pill Trigger -->
+        <div class="stylist-step is-active" id="stylistStepOne">
+            <div class="step-one-frame">
+                <div class="step-one-left">
+                    <h2>Let’s design your home</h2>
+                    <span class="short-dash"></span>
+                </div>
+
+                <div class="step-one-center">
+                    <div class="info-box-card">
+                        <p class="info-box-title">Apartment / house info</p>
+
+                        <div class="info-box-fields">
+                            <input type="text" id="spaceSizeInput" placeholder="How big it is (e.g. 85 m² apartment)" />
+                            <input type="text" id="spaceLocationInput" placeholder="Where it is (city, floor, natural light)" />
+                            <select id="spaceStyleSelect">
+                                <option value="" disabled selected>What style do you prefer</option>
+                                <option value="Hearth Style">Hearth Style</option>
+                                <option value="Japandi">Japandi</option>
+                                <option value="Warm Minimalism">Warm Minimalism</option>
+                            </select>
+                            <input type="text" id="spaceColorsInput" placeholder="What colors (e.g. walnut, travertine, bronze)" />
+                        </div>
+                    </div>
+
+                    <!-- Bottom Pill Trigger from Sketch -->
+                    <button type="button" class="pill-advance-btn" id="toAiCanvasBtn" aria-label="Continue to AI">
+                        <span class="pill-dash"></span>
+                        <span class="pill-return">↳</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- STEP 2: Wide Rounded AI Canvas (image_2457cc.png) -->
+        <div class="stylist-step" id="stylistStepTwo">
+            <div class="step-two-outer">
+                <div class="step-two-top">
+                    <span class="ai-label">AI</span>
+                    <button type="button" class="nav-pill-btn" id="editBriefBtn">← Edit space info</button>
+                </div>
+
+                <div class="wide-ai-bowl">
+                    <div class="ai-conversation-feed" id="aiFeed"></div>
+
+                    <form class="ai-pill-composer" id="aiComposerForm">
+                        <input
+                            type="text"
+                            id="aiPromptInput"
+                            placeholder="Refine layout, lighting, or Nook pieces..."
+                            autocomplete="off"
+                        />
+                        <button type="submit" class="ai-send-btn" aria-label="Send">↳</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

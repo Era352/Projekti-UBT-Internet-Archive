@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--nineties-paper);
+    color: var(--nineties-dark);
+}
+
+a {
+    color: var(--nineties-dark);
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: var(--nineties-paper);
+    border-bottom: 1px solid var(--nineties-beige);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    color: var(--nineties-slate);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a:hover {
+    color: var(--nineties-slate);
+    text-decoration: underline;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    background-color: var(--nineties-slate);
+    color: var(--nineties-paper);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    padding: 8px 20px;
+    border: 1px solid var(--nineties-slate);
+    box-shadow: 3px 3px 0 rgba(52, 70, 83, 0.15);
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--nineties-dark);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--nineties-slate);
+}
+
+.btn-outline:hover {
+    background-color: var(--nineties-blue);
+    color: var(--nineties-dark);
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 90px 10%;
+    border-bottom: 1px solid var(--nineties-beige);
+}
+
+.hero-year {
+    font-family: monospace;
+    letter-spacing: 2px;
+    color: #778994;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    font-weight: normal;
+    color: var(--nineties-slate);
+    max-width: 750px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 600px;
+}

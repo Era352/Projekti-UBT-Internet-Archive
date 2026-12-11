@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="classic-2019">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VELVET // 2019 Insider Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="2019.css" />
+    <script src="2019.js" defer></script>
+    
+</head>
+<body>
+    <div class="app-shell">
+        <!-- FAR-LEFT: DISCORD SERVER DOCK -->
+        <nav class="server-dock" aria-label="Servers">
+            <button class="server-icon is-active" data-server="velvet" title="VELVET // 2019 Club">V</button>
+            <div class="dock-divider"></div>
+            <button class="server-icon" data-server="archive" title="r/2019Archive">19</button>
+            <button class="server-icon" data-server="vip" title="Afterhours VIP">✦</button>
+        </nav>
+        <nav   >
+
+        <!-- LEFT RAIL: CHANNEL TREE + USER STATUS -->
+        <aside class="channel-sidebar">
+            <header class="server-header">
+                <div class="server-title-wrap">
+                    <span class="verified-badge">✦</span>
+                    <h1 id="serverTitle">VELVET // 2019</h1>
+                </div>
+                <span class="tier-pill">LVL 3 BOOST</span>
+            </header>
+
+            <div class="channel-scroll">
+                <div class="channel-group">
+                    <p class="group-label">▾ REDDIT CARD FEEDS</p>
+                    <button class="channel-btn is-active" data-channel="general-feed" data-type="feed">
+                        <span class="ch-hash">#</span> general-feed
+                        <span class="ch-badge">HOT</span>
+                    </button>
+                    <button class="channel-btn" data-channel="luxury-drops" data-type="feed">
+                        <span class="ch-hash">#</span> luxury-drops
+                    </button>
+                    <button class="channel-btn" data-channel="glitch-rumors" data-type="feed">
+                        <span class="ch-hash">#</span> glitch-rumors
+                        <span class="ch-badge is-vip">VIP</span>
+                    </button>
+                </div>
+
+                <div class="channel-group">
+                    <p class="group-label">▾ LIVE DISCORD LOUNGES</p>
+                    <button class="channel-btn" data-channel="afterhours-chat" data-type="chat">
+                        <span class="ch-hash">#</span> afterhours-chat
+                        <span class="live-dot"></span>
+                    </button>
+                    <button class="channel-btn" data-channel="vibe-check" data-type="chat">
+                        <span class="ch-hash">#</span> vibe-check
+                    </button>
+                </div>
+            </div>
+
+            <!-- BOTTOM USER STATUS BAR -->
+            <footer class="user-panel">
+                <div class="user-avatar-wrap">
+                    <div class="avatar-circle" style="--av-bg: #7289da;">Y</div>
+                    <span class="status-dot is-online"></span>
+                </div>
+                <div class="user-meta">
+                    <span class="user-name">you_2019</span>
+                    <span class="user-status" id="userStatusText">curating luxury ✨</span>
+                </div>
+                <button class="status-cycle-btn" id="cycleStatusBtn" title="Change Status">✎</button>
+            </footer>
+        </aside>
+
+        <!-- CENTER STAGE: TOP BAR + FEED / CHAT VIEWPORT -->
+        <main class="main-stage">
+            <header class="stage-header">
+                <div class="channel-heading">
+                    <span class="header-hash">#</span>
+                    <h2 id="activeChannelName">general-feed</h2>
+                    <span class="header-divider">|</span>
+                    <p id="activeChannelDesc">Curated 2019 aesthetic drops, flex culture &amp; insider threads</p>
+                </div>
+
+                <div class="header-controls">
+                    <button class="theme-toggle-btn" id="themeToggleBtn">
+                        <span class="theme-indicator"></span>
+                        <span id="themeLabel">Skin: 2019 Blurple</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- VIEW A: 2019 NEW-REDDIT CARD FEED -->
+            <section class="feed-viewport is-active" id="feedViewport">
+                <!-- Quick Post Composer -->
+                <form class="composer-card" id="postComposer">
+                    <div class="composer-top">
+                        <div class="avatar-circle small" style="--av-bg: #7289da;">Y</div>
+                        <input type="text" id="postTitleInput" placeholder="Drop a 2019 thread title or insider leak..." required />
+                    </div>
+                    <div class="composer-bottom">
+                        <textarea id="postBodyInput" rows="2" placeholder="Add context, links, or commentary (optional)..."></textarea>
+                        <div class="composer-actions">
+                            <select id="postFlairSelect" aria-label="Select Post Flair">
+                                <option value="TREND">TREND</option>
+                                <option value="VIP">VIP ONLY</option>
+                                <option value="OC">OC</option>
+                                <option value="GLITCH">GLITCH</option>
+                            </select>
+                            <button type="submit" class="primary-post-btn">Post Thread</button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Reddit Sort Bar -->
+                <div class="sort-bar">
+                    <button class="sort-pill is-active" data-sort="hot">🔥 Hot</button>
+                    <button class="sort-pill" data-sort="new">✦ New</button>
+                    <button class="sort-pill" data-sort="top">▲ Top 2019</button>
+                </div>
+
+                <!-- Dynamic Post List -->
+                <div class="posts-container" id="postsContainer"></div>
+            </section>
+
+            <!-- VIEW B: 2019 DISCORD REAL-TIME CHAT -->
+            <section class="chat-viewport" id="chatViewport">
+                <div class="chat-messages" id="chatMessages"></div>
+                <form class="chat-input-bar" id="chatForm">
+                    <input type="text" id="chatInput" placeholder="Message #afterhours-chat..." autocomplete="off" />
+                    <button type="submit">Send</button>
+                </form>
+            </section>
+        </main>
+
+        <!-- RIGHT RAIL: COMMUNITY WIDGET + ONLINE MEMBERS -->
+        <aside class="right-rail">
+            <div class="community-card">
+                <div class="community-banner"></div>
+                <div class="community-body">
+                    <div class="community-title-row">
+                        <span class="community-badge">r/VELVET</span>
+                        <button class="join-btn is-joined" id="insiderPassBtn">Insider ✓</button>
+                    </div>
+                    <p class="community-bio">
+                        Private 2019 aesthetic archive &amp; late-night lounge. Glossy surfaces, curated luxury, and what hides behind the algorithm.
+                    </p>
+                    <div class="community-stats">
+                        <div>
+                            <strong>48.2k</strong>
+                            <span>Members</span>
+                        </div>
+                        <div>
+                            <strong class="online-stat">● 1,409</strong>
+                            <span>Online</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="member-list-section">
+                <p class="role-header">FOUNDERS — 2</p>
+                <button class="member-row" data-member="geonu">
+                    <div class="avatar-circle small" style="--av-bg: #d9a77c;">G</div>
+                    <div class="member-info">
+                        <span class="member-name role-founder">geonu.wav</span>
+                        <span class="member-activity">Listening to Spotify</span>
+                    </div>
+                </button>
+                <button class="member-row" data-member="joomi">
+                    <div class="avatar-circle small" style="--av-bg: #e07a9a;">J</div>
+                    <div class="member-info">
+                        <span class="member-name role-founder">joomi_edit</span>
+                        <span class="member-activity">Editing storyboard_v4</span>
+                    </div>
+                </button>
+
+                <p class="role-header">INSIDERS — 3</p>
+                <button class="member-row" data-member="vespera">
+                    <div class="avatar-circle small" style="--av-bg: #7289da;">V</div>
+                    <div class="member-info">
+                        <span class="member-name role-mod">vespera_arch</span>
+                        <span class="member-activity">In #luxury-drops</span>
+                    </div>
+                </button>
+                <button class="member-row" data-member="kuro">
+                    <div class="avatar-circle small" style="--av-bg: #43b581;">K</div>
+                    <div class="member-info">
+                        <span class="member-name role-insider">kuro_019</span>
+                        <span class="member-activity">AirPods Pro · Connected</span>
+                    </div>
+                </button>
+                <button class="member-row" data-member="null">
+                    <div class="avatar-circle small" style="--av-bg: #5865f2;">?</div>
+                    <div class="member-info">
+                        <span class="member-name role-insider">glitch_observer</span>
+                        <span class="member-activity">Watching the feed...</span>
+                    </div>
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- DISCORD USER PROFILE POPOUT MODAL -->
+    <div class="profile-popout" id="profilePopout" aria-hidden="true">
+        <div class="popout-banner" id="popoutBanner"></div>
+        <div class="popout-content">
+            <div class="popout-avatar" id="popoutAvatar">G</div>
+            <h3 id="popoutName">geonu.wav</h3>
+            <span class="popout-tag" id="popoutTag">#2019 · FOUNDER</span>
+            <p class="popout-bio" id="popoutBio">Late-night vinyl sets, minimalist spaces, and private invites.</p>
+            <button class="popout-close" id="closePopoutBtn">Close Card</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

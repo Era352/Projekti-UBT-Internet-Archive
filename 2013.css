@@ -1,0 +1,522 @@
+:root {
+    --paper-bg: #f4f1ea;
+    --sheet-bg: #ffffff;
+    --ink-dark: #18181b;
+    --ink-body: #2e2e34;
+    --ink-muted: #6b6b76;
+    --hairline: #dcd7cc;
+    --flat-teal: #16a085;
+    --flat-coral: #e74c3c;
+    --flat-cobalt: #2980b9;
+    --flat-amber: #f39c12;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--paper-bg);
+    color: var(--ink-dark);
+    line-height: 1.7;
+}
+
+/* Top Progress Bar */
+.read-progress-wrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: rgba(24, 24, 27, 0.08);
+    z-index: 100;
+}
+
+.read-progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: var(--flat-coral);
+    transition: width 0.12s linear;
+}
+
+/* 2013 Flat Editorial Masthead */
+.mag-header {
+    position: sticky;
+    top: 4px;
+    z-index: 50;
+    background-color: var(--ink-dark);
+    color: #ffffff;
+    border-bottom: 3px solid var(--flat-teal);
+}
+
+.mag-header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.brand-lockup {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.issue-badge {
+    font-size: 0.68rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    background-color: var(--flat-teal);
+    color: #ffffff;
+    padding: 3px 7px;
+}
+
+.mag-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.mag-date {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    color: #a1a1aa;
+    font-weight: 700;
+}
+
+/* Spread Navigation */
+.spread-nav {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.spread-tab {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #d4d4d8;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 7px 12px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.spread-tab:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.spread-tab.is-active {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: var(--ink-dark);
+}
+
+/* Utility Buttons */
+.mag-tools {
+    display: flex;
+    gap: 8px;
+}
+
+.tool-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 7px 12px;
+    cursor: pointer;
+}
+
+.tool-btn.is-active-trace {
+    background-color: var(--flat-amber);
+    border-color: var(--flat-amber);
+    color: var(--ink-dark);
+}
+
+.tool-btn.accent-btn {
+    background-color: var(--flat-coral);
+    border-color: var(--flat-coral);
+    color: #ffffff;
+}
+
+.status-led {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #9ca3af;
+}
+
+.tool-btn.is-active-trace .status-led {
+    background-color: var(--ink-dark);
+}
+
+/* Main Grid Layout */
+.mag-container {
+    max-width: 1120px;
+    margin: 34px auto 64px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+/* Left Index Column */
+.issue-index {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: sticky;
+    top: 84px;
+}
+
+.index-box,
+.reblog-box {
+    background-color: var(--sheet-bg);
+    border: 1px solid var(--hairline);
+    padding: 18px;
+}
+
+.index-kicker {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    color: var(--ink-muted);
+    margin-bottom: 12px;
+}
+
+.index-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.index-list button {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 6px 8px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--ink-body);
+    cursor: pointer;
+    border-left: 3px solid transparent;
+}
+
+.index-list button:hover,
+.index-list button.is-current {
+    border-left-color: var(--flat-teal);
+    background-color: var(--paper-bg);
+    color: var(--ink-dark);
+}
+
+.reblog-box blockquote {
+    font-style: italic;
+    font-size: 0.92rem;
+    color: var(--ink-dark);
+    margin-bottom: 8px;
+}
+
+.quote-meta {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* Center Article Sheet */
+.article-sheet {
+    background-color: var(--sheet-bg);
+    border: 1px solid var(--hairline);
+    padding: 36px 42px;
+}
+
+.article-kicker-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.section-tag {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: var(--flat-coral);
+}
+
+.read-time {
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--ink-muted);
+}
+
+.article-headline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+}
+
+.article-deck {
+    font-size: 1.08rem;
+    font-weight: 400;
+    color: var(--ink-muted);
+    margin-bottom: 18px;
+}
+
+.byline-bar {
+    display: flex;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    padding: 12px 0;
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    margin-bottom: 24px;
+}
+
+/* Flat 2013 Graphic Tile Banner */
+.editorial-tile-banner {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1fr;
+    margin-bottom: 26px;
+    border: 1px solid var(--ink-dark);
+}
+
+.tile-block {
+    padding: 24px 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: 0.1em;
+    text-align: center;
+    color: #ffffff;
+}
+
+.tile-one { background-color: var(--ink-dark); }
+.tile-two { background-color: var(--flat-cobalt); }
+.tile-three { background-color: var(--flat-teal); }
+
+/* Article Prose */
+.article-body p {
+    font-size: 1rem;
+    color: var(--ink-body);
+    margin-bottom: 18px;
+}
+
+.article-body h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 26px 0 10px;
+    color: var(--ink-dark);
+}
+
+/* Trace / Metadata Callouts */
+.trace-callout {
+    display: none;
+    padding: 12px 16px;
+    margin: 18px 0;
+    background-color: #fffbeb;
+    border-left: 4px solid var(--flat-amber);
+    font-size: 0.88rem;
+    color: var(--ink-dark);
+}
+
+body.trace-enabled .trace-callout {
+    display: block;
+}
+
+.trace-callout code {
+    font-weight: 700;
+}
+
+/* Marginalia & Reader Notes */
+.issue-notes-section {
+    margin-top: 34px;
+    padding-top: 24px;
+    border-top: 2px solid var(--ink-dark);
+}
+
+.notes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.notes-header h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+.mini-reblog-btn {
+    background-color: var(--ink-dark);
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.note-card {
+    background-color: var(--paper-bg);
+    border-left: 3px solid var(--flat-cobalt);
+    padding: 12px 14px;
+}
+
+.note-card p {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.note-card span {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--ink-muted);
+}
+
+/* Slide-Over Ask Drawer */
+.ask-drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    z-index: 80;
+}
+
+.ask-drawer-backdrop.is-open {
+    display: block;
+}
+
+.ask-drawer {
+    position: fixed;
+    top: 0;
+    right: -380px;
+    width: 360px;
+    max-width: 100vw;
+    height: 100vh;
+    background-color: var(--sheet-bg);
+    border-left: 3px solid var(--flat-coral);
+    padding: 24px;
+    z-index: 90;
+    transition: right 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.ask-drawer.is-open {
+    right: 0;
+}
+
+.ask-drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ask-drawer-header h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.close-drawer-btn {
+    background: none;
+    border: 1px solid var(--hairline);
+    width: 30px;
+    height: 30px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.ask-subcopy {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+}
+
+.ask-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ask-form label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.ask-form input,
+.ask-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--hairline);
+    background-color: var(--paper-bg);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.92rem;
+}
+
+.submit-ask-btn {
+    margin-top: 6px;
+    padding: 11px;
+    background-color: var(--ink-dark);
+    color: #ffffff;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+@media (max-width: 860px) {
+    .mag-container {
+        grid-template-columns: 1fr;
+    }
+    .issue-index {
+        position: static;
+    }
+    .article-sheet {
+        padding: 24px 20px;
+    }
+}

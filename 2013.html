@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FLATLINE // Issue 09 — Late 2013 Web Magazine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="2013.css" />
+    <script src="2013.js" defer></script>
+</head>
+<body>
+    <!-- Top Reading Progress Bar -->
+    <div class="read-progress-wrap">
+        <div class="read-progress-bar" id="readProgressBar"></div>
+    </div>
+
+    <!-- 2013 Magazine Masthead -->
+    <header class="mag-header">
+        <div class="mag-header-inner">
+            <div class="brand-lockup">
+                <span class="issue-badge">VOL. 04 // ISSUE 09</span>
+                <a href="#top" class="mag-title" id="magHomeLink">FLATLINE</a>
+                <span class="mag-date">AUTUMN 2013</span>
+            </div>
+
+            <nav class="spread-nav" aria-label="Magazine Spreads">
+                <button class="spread-tab is-active" data-spread="cover">01 Cover</button>
+                <button class="spread-tab" data-spread="sound">02 Sound &amp; Night</button>
+                <button class="spread-tab" data-spread="flat">03 Flat UI</button>
+                <button class="spread-tab" data-spread="trace">04 Metadata</button>
+            </nav>
+
+            <div class="mag-tools">
+                <button class="tool-btn" id="traceToggleBtn" aria-pressed="false">
+                    <span class="status-led"></span>
+                    <span>Trace Notes: OFF</span>
+                </button>
+                <button class="tool-btn accent-btn" id="openAskDrawerBtn">Ask Box</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Editorial Stage -->
+    <main class="mag-container" id="top">
+        <!-- Left Index Column -->
+        <aside class="issue-index">
+            <div class="index-box">
+                <p class="index-kicker">IN THIS ISSUE</p>
+                <ul class="index-list" id="issueIndexList">
+                    <li><button data-jump="cover" class="is-current">The Flat Glass Transition</button></li>
+                    <li><button data-jump="sound">6-Second Loops &amp; Midnight Synth</button></li>
+                    <li><button data-jump="flat">Goodbye Bevels, Hello Grids</button></li>
+                    <li><button data-jump="trace">Who Keeps the Server Logs?</button></li>
+                </ul>
+            </div>
+
+            <div class="reblog-box">
+                <p class="index-kicker">REBLOGGED QUOTE</p>
+                <blockquote id="featuredQuote">
+                    “Everything went flat overnight—no more stitched leather, no more glass reflections, just pure color and type.”
+                </blockquote>
+                <span class="quote-meta">reblogged via tumblr · 2013</span>
+            </div>
+        </aside>
+
+        <!-- Center Article Column -->
+        <article class="article-sheet" id="articleSheet">
+            <div class="article-kicker-row">
+                <span class="section-tag" id="articleSectionTag">COVER STORY</span>
+                <span class="read-time" id="articleReadTime">4 MIN READ · OCT 2013</span>
+            </div>
+
+            <h1 class="article-headline" id="articleHeadline">
+                The Flat Glass Transition: Why 2013 Felt Like Switching Lights On in a Dark Room
+            </h1>
+
+            <p class="article-deck" id="articleDeck">
+                Between skeuomorphic buttons, six-second video loops, and sudden questions about digital privacy, 2013 rewired how the web looked and felt.
+            </p>
+
+            <div class="byline-bar">
+                <span>By <strong>Editorial Desk</strong></span>
+                <span>·</span>
+                <span>Filed under <strong>Culture &amp; Interface</strong></span>
+            </div>
+
+            <!-- Flat Graphic Banner (Zero External Images) -->
+            <div class="editorial-tile-banner" id="articleBanner">
+                <div class="tile-block tile-one">2013</div>
+                <div class="tile-block tile-two">FLAT // GRID</div>
+                <div class="tile-block tile-three">NO BEVELS</div>
+            </div>
+
+            <!-- Article Body -->
+            <div class="article-body" id="articleBody">
+                <p>
+                    In 2013, the internet stood right on a seam. One browser tab still felt like a physical desk—glossy buttons, drop shadows, faux-leather textures, and heavy skeuomorphic details—while the next tab opened into crisp solid color blocks, thin hairline borders, and wide-open sans-serif type.
+                </p>
+
+                <div class="trace-callout" data-trace>
+                    <strong>[TRACE LOG // 21:14 UTC]</strong> Editorial note: Designers in late 2013 argued fiercely over whether removing drop shadows made interfaces clearer or stripped away personality.
+                </div>
+
+                <h2>A Web Built for Speed and Scrolling</h2>
+                <p>
+                    Long-scrolling single-page sites, parallax depth, and clean three-column grids replaced cluttered portals. People didn't just click links anymore; they scrolled through stories, reblogged monochrome frames, and watched six-second loops repeat until the punchline became muscle memory.
+                </p>
+
+                <div class="trace-callout" data-trace>
+                    <strong>[TRACE LOG // 22:08 UTC]</strong> Archival tag: <code>#2013-web #flat-design #scroll-storytelling</code> — zero stock photos required when typography and color blocks carry the grid.
+                </div>
+
+                <h2>What Stayed Behind the Screen</h2>
+                <p>
+                    Beneath the playful memes, indie-sleaze playlists, and bright flat tiles, 2013 also marked a turning point in how people thought about digital footprints and surveillance. Sharing everything felt effortless—until users started asking who was watching the feed and keeping the records.
+                </p>
+            </div>
+
+            <!-- Reader Reblogs / Notes Feed -->
+            <section class="issue-notes-section">
+                <div class="notes-header">
+                    <h3>Issue Marginalia &amp; Reader Notes (<span id="notesCount">2</span>)</h3>
+                    <button class="mini-reblog-btn" id="reblogHeadlineBtn">+ Reblog Headline</button>
+                </div>
+                <div class="notes-list" id="notesList">
+                    <div class="note-card">
+                        <p>“Parallax scrolling + Lato + solid color blocks was the entire 2013 portfolio starter pack.”</p>
+                        <span>anon_ask · 14m ago</span>
+                    </div>
+                    <div class="note-card">
+                        <p>“Reblogging quotes on Tumblr at 1am felt like curating your own private zine.”</p>
+                        <span>monochrome_kid · 48m ago</span>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- Slide-Over 2013 "Ask Box" Drawer -->
+    <div class="ask-drawer-backdrop" id="askDrawerBackdrop"></div>
+    <aside class="ask-drawer" id="askDrawer" aria-hidden="true">
+        <div class="ask-drawer-header">
+            <h3>2013 Ask Box</h3>
+            <button class="close-drawer-btn" id="closeAskDrawerBtn" aria-label="Close Ask Box">✕</button>
+        </div>
+        <p class="ask-subcopy">
+            Send an anonymous note, memory, or question to this issue's marginalia board.
+        </p>
+        <form id="askForm" class="ask-form">
+            <label for="askAuthorInput">Handle (optional)</label>
+            <input type="text" id="askAuthorInput" placeholder="anonymous" maxlength="28" />
+
+            <label for="askMessageInput">Your Ask / Note</label>
+            <textarea id="askMessageInput" rows="4" placeholder="What do you remember most about 2013?" required></textarea>
+
+            <button type="submit" class="submit-ask-btn">Send to Issue</button>
+        </form>
+    </aside>
+
+    <script src="magazine.js"></script>
+</body>
+</html>

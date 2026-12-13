@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FASHION SHOW</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="2007.css" />
+    <script src="2007.js" defer></script>
+</head>
+<body>
+
+    <div class="flash-overlay" id="flashoverlay"></div>
+
+    <nav class="time-nav">
+        <div class="logo">۫ ๋ׅ✶۫✧˖𝒜ℛ𝒞ℋ𝒾𝒱ℰ⟢๋࣭ ✶⭑</div>
+        <ul class="nav-links">
+            <li><a href="#runway">The runway</a></li>
+            <li><a href="#chart">TRL Top 5</a></li>
+        </ul>
+    </nav>
+
+    <div class="marquee-strip">
+        〢Live from LA⁞AUTUMN•WINTER 2007 COUTURE⁞✧ VIP ACCESS✧⁞
+    </div>
+
+    <header class="hero">
+        <span class="season-pill">Velour & Diamonds</span>
+        <p>
+            Crystal-studded corsets, liquid chrome mini-dresses, oversized shield sunglasses, and low-rise silhouettes—celebrating the fearless baddie aesthetic that defined 2007 pop culture.
+        </p>
+        <div class="hero-actions">
+      <button class="glossy-btn" onclick="triggerFlash()"> SNAP PAPARAZZI FLASH</button>
+      <a href="#runway" class="outline-btn">Explore Lookbook ↓</a>
+    </div>
+  </header>
+
+  <section class="section-wrap" id="runway">
+    <div class="section-title">
+        <h2>2007 Runway Lookbook</h2>
+        <p>Filter the collection by stage couture, off-duty paparazzi street style, or iconic accessories.</p>
+    </div>
+
+    <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterLooks('all', this)">All Looks</button>
+        <button class="filter-btn" onclick="filterLooks('stage', this)">Pop Stage</button>
+        <button class="filter-btn" onclick="filterLooks('street', this)"></button>
+        <button class="filter-btn" onclick="filterLooks('accessories', this)">It-Accessories</button>
+    </div>
+
+    <div class="runway-grid">
+        <article class="look-card" data-category="stage">
+        <div class="look-visual">
+            <span class="tag-pill">BLACKOUT ERA</span>
+             <img src="2010/1.png" alt="corset, black leather boots, black bag"/>
+        </div>
+        <div class="look-info">
+            <h3>Sequin Corset & Knee-High Boots</h3>
+            <p>High-shine black and silver crystal bodysuits paired with patent leather stiletto boots made for spotlight choreography.</p>
+        </div>
+        </article>
+
+         <article class="look-card" data-category="stage">
+        <div class="look-visual">
+            <span class="tag-pill">OFF-DUTY ICON</span>
+             <img src="2010/1.png" alt="corset, black leather boots, black bag"/>
+        </div>
+        <div class="look-info">
+            <h3>Low-Rise Denim & Baby Tees</h3>
+            <p>Ultra-low-waist flared jeans, cropped graphic tees with metallic foil prints, and iced-coffee runs down Robertson Blvd.</p>
+        </div>
+        </article>
+
+          <article class="look-card" data-category="stage">
+        <div class="look-visual">
+            <span class="tag-pill">MUST-HAVE 2007</span>
+             <img src="2010/1.png" alt="corset, black leather boots, black bag"/>
+        </div>
+        <div class="look-info">
+            <h3>Oversized Shield Shades & Moto Bags</h3>
+            <p>Bug-eye gradient sunglasses, chunky studded leather totes, and flip phones dangling with rhinestone charms.</p>
+        </div>
+        </article>
+
+        <article class="look-card" data-category="stage">
+        <div class="look-visual">
+            <span class="tag-pill">VMA GLAM</span>
+             <img src="2010/1.png" alt="corset, black leather boots, black bag"/>
+        </div>
+        <div class="look-info">
+            <h3>Liquid Chrome Mini Dress</h3>
+            <p>Mirror-finish metallic halter dresses engineered to catch every single camera flash across the red carpet.</p>
+        </div>
+        </article>
+
+    </div>
+  </section>
+
+  <section class="section-wrap" id="chart">
+    <div class="section-title">
+        <h2>TRL Top 5 Trend Countdown</h2>
+        <p>The defining pieces ruling red carpets, music videos, and magazine covers in 2007.</p>    
+    </div>
+
+    <div class="chart-box">
+        <div class="chart-row">
+            <div class="rank-num">#01</div>
+            <div class="chart-details">
+                <h4>Patent Leather & Metallic Corsets</h4>
+                <span>Worn with fishnets and crystal chokers for peak pop-diva stage presence.</span>
+            </div>
+            <span class="vote-badge">ICONIC</span>
+        </div>
+
+
+         <div class="chart-row">
+            <div class="rank-num">#02</div>
+            <div class="chart-details">
+                <h4>Oversized Gradient Shield Sunglasses</h4>
+                <span>The ultimate "no photos please" accessory spotted outside every studio.</span>
+            </div>
+            <span class="vote-badge">TRENDING</span>
+        </div>
+
+
+
+         <div class="chart-row">
+            <div class="rank-num">#03</div>
+            <div class="chart-details">
+                <h4>Velour Tracksuits & Rhinestone Belts</h4>
+                <span>Effortless off-duty glamour paired with hoop earrings and lip gloss.</span>
+            </div>
+            <span class="vote-badge">ICONIC</span>
+        </div>
+    </div>
+  </section>
+
+  <footer>
+    ✶ 2007 POP COUTURE & RUNWAY ARCHIVE[BUILT WITH HTML, CSS & JS] ✶
+  </footer>
+</body>
+</html>

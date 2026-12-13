@@ -1,0 +1,370 @@
+/* =========================================
+   1. 1990s RETRO PALETTE & TOKENS
+   ========================================= */
+:root {
+  --bg-indigo: #19134d;
+  --bg-grid: rgba(0, 255, 224, 0.08);
+  --surface: #fffdf5;
+  --ink: #14112b;
+  --cobalt: #2563eb;
+  --magenta: #ff2a85;
+  --acid-yellow: #ffe600;
+  --mint: #00e5b8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Space Mono', monospace;
+  background-color: var(--bg-indigo);
+  background-image:
+    linear-gradient(to right, var(--bg-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--bg-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+/* Turbo mode toggles loud retro accent glow */
+body.turbo-active .window-box {
+  box-shadow: 10px 10px 0 var(--acid-yellow);
+}
+
+body.turbo-active .retro-card {
+  box-shadow: 8px 8px 0 var(--mint);
+}
+
+/* =========================================
+   2. NAVIGATION & TICKER
+   ========================================= */
+.retro-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 2rem;
+  background: var(--surface);
+  border-bottom: 4px solid var(--ink);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.retro-logo {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--acid-yellow);
+  padding: 0.25rem 0.8rem;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--magenta);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+  color: var(--magenta);
+  text-decoration: underline;
+}
+
+.ticker-bar {
+  background: var(--magenta);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  border-bottom: 3px solid var(--ink);
+}
+
+/* =========================================
+   3. RETRO WINDOW HERO
+   ========================================= */
+.hero {
+  max-width: 860px;
+  margin: 3.5rem auto 3rem;
+  padding: 0 1.5rem;
+}
+
+.window-box {
+  background: var(--surface);
+  border: 3px solid var(--ink);
+  box-shadow: 10px 10px 0 var(--magenta);
+  transition: box-shadow 0.25s ease;
+}
+
+.window-titlebar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.55rem 1rem;
+  background: linear-gradient(90deg, var(--cobalt), #6d28d9);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-bottom: 3px solid var(--ink);
+}
+
+.window-body {
+  padding: 2.5rem 1.75rem;
+  text-align: center;
+}
+
+.retro-tag {
+  display: inline-block;
+  background: var(--mint);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 0.25rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  line-height: 1.1;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #2c284b;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.bevel-btn {
+  background: var(--acid-yellow);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  padding: 0.75rem 1.6rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform 0.15s ease;
+}
+
+.bevel-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.secondary-btn {
+  background: #ffffff;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 var(--cobalt);
+}
+
+.secondary-btn:hover {
+  background: var(--mint);
+}
+
+/* =========================================
+   4. VAULT CARDS & FILTER BAR
+   ========================================= */
+.section-wrap {
+  max-width: 1120px;
+  margin: 0 auto 4rem;
+  padding: 0 1.5rem;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.section-title h2 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 0.35rem;
+}
+
+.section-title p {
+  color: #c7d2fe;
+  font-size: 0.92rem;
+}
+
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.25rem;
+}
+
+.filter-btn {
+  background: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 0.5rem 1.1rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--acid-yellow);
+}
+
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.retro-card {
+  background: var(--surface);
+  border: 3px solid var(--ink);
+  box-shadow: 7px 7px 0 var(--cobalt);
+  transition: transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.retro-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 10px 10px 0 var(--magenta);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.9rem;
+  background: #e0e7ff;
+  border-bottom: 2px solid var(--ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.badge-pill {
+  background: var(--magenta);
+  color: #ffffff;
+  padding: 0.15rem 0.5rem;
+  border: 1.5px solid var(--ink);
+}
+
+.item-visual {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.4rem;
+  background: #fef9c3;
+  border-bottom: 2px solid var(--ink);
+}
+
+.item-info {
+  padding: 1.25rem;
+}
+
+.item-info h3 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 0.45rem;
+}
+
+.item-info p {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #2c284b;
+}
+
+/* =========================================
+   5. PICKS LIST & FOOTER
+   ========================================= */
+.picks-box {
+  background: var(--surface);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--mint);
+}
+
+.pick-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.4rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.pick-row:last-child {
+  border-bottom: none;
+}
+
+.pick-rank {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--magenta);
+}
+
+.pick-row h4 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.pick-row p {
+  font-size: 0.85rem;
+  color: #2c284b;
+}
+
+.status-chip {
+  background: var(--acid-yellow);
+  border: 2px solid var(--ink);
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+footer {
+  text-align: center;
+  padding: 1.75rem 1rem;
+  background: var(--surface);
+  border-top: 3px solid var(--ink);
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+}

@@ -131,3 +131,65 @@ nav a:hover {
     background-color: var(--nineties-blue);
     text-decoration: none;
 }
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 10%;
+}
+
+.about-intro {
+    max-width: 700px;
+    text-align: center;
+}
+
+.about-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: normal;
+    color: var(--nineties-slate);
+    margin-bottom: 20px;
+}
+
+.about-intro p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.team {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.team-card {
+    width: 280px;
+    padding: 25px;
+    background-color: #E4DDCE;
+    border: 1px solid var(--nineties-beige);
+    box-shadow: 4px 5px 0 rgba(52, 70, 83, 0.12);
+}
+
+.team-card h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 22px;
+    color: var(--nineties-slate);
+    margin-bottom: 5px;
+}
+
+.team-role {
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: #778994;
+    margin-bottom: 12px;
+}
+
+.team-card p {
+    line-height: 1.7;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetArchive — 10s Web Museum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="10smuseum.css" />
+  <script src="home.js" defer></script>
+  <script src="10smuseum.js" defer></script>
+</head>
+<body class="museum-10s-page">
+
+  <header class="navbar">
+    <a href="home.html" class="brand">NetArchive</a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="home.html#home">Home</a>
+      <a href="home.html#timeline">Timeline</a>
+      <a href="home.html#gallery">Gallery</a>
+      <a href="home.html#about">About</a>
+    </nav>
+
+    <div class="auth-buttons" id="authArea">
+      <button type="button" class="btn-outline" onclick="openAuth('Login')">Login</button>
+      <button type="button" class="btn-solid" onclick="openAuth('Register')">Register</button>
+    </div>
+  </header>
+
+  <main class="museum-stage">
+    <div class="museum-topbar">
+      <a href="home.html#gallery" class="museum-back">← Back to Gallery</a>
+      <span class="mono-tag">MUSEUM EXHIBIT · 2010S</span>
+    </div>
+
+    <article class="museum-exhibit" aria-labelledby="eraHeading">
+      <div class="museum-header">
+        <span class="museum-year-pill">2010 – 2019</span>
+        <h1 id="eraHeading" class="museum-big-title">10s</h1>
+        <p class="museum-lead">
+          Mobile-first grids, curated photo streams, flat UI clarity, and late-decade dark-mode personal logs.
+        </p>
+      </div>
+
+      <div class="museum-grid">
+        <section class="museum-block">
+          <span class="mono-tag">01 / CONTEXT</span>
+          <h2>What Was Happening Back Then</h2>
+          <p>
+            Smartphones reshaped browsing habits—interfaces had to adapt smoothly from pocket screens to desktop monitors while visual feeds grew central.
+          </p>
+        </section>
+
+        <section class="museum-block">
+          <span class="mono-tag">02 / INTERFACE</span>
+          <h2>How Pages Were Built</h2>
+          <p>
+            Responsive grids, clean cards, editorial type pairings, and later high-contrast dark surfaces replaced heavy gloss and clutter.
+          </p>
+        </section>
+
+        <section class="museum-block">
+          <span class="mono-tag">03 / ARTIFACT NOTE</span>
+          <h2>Why It Stands Out</h2>
+          <p>
+            The 2010s marked the pivot toward mobile ergonomics and distinct visual moods—ranging from bright curated boards to intimate night logs.
+          </p>
+        </section>
+      </div>
+
+      <div class="museum-footer-bar">
+        <div class="museum-swatches" id="eraSwatches" aria-label="2010s web color swatches">
+          <button type="button" class="swatch-chip" data-hex="#B86B77" style="--chip:#B86B77;">#B86B77</button>
+          <button type="button" class="swatch-chip" data-hex="#FAE8E6" style="--chip:#FAE8E6;">#FAE8E6</button>
+          <button type="button" class="swatch-chip" data-hex="#B91C1C" style="--chip:#B91C1C;">#B91C1C</button>
+        </div>
+
+        <div class="museum-cta-group">
+          <a href="2013.html" class="btn-solid">Enter 2013 Era →</a>
+          <a href="2019.html" class="btn-outline">Enter 2019 Era →</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+</body>
+</html>

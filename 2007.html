@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FASHION SHOW — 2007 ARCHIVE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="2007.css" />
+    <script src="2007.js" defer></script>
+</head>
+<body>
+
+    <div class="flash-overlay" id="flashoverlay"></div>
+
+    <nav class="time-nav">
+        <div class="logo">۫ ๋ׅ✶۫✧˖𝒜ℛ𝒞ℋ𝒾𝒱ℰ⟢๋࣭ ✶⭑</div>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="#runway">The Runway</a></li>
+            <li><a href="#chart">TRL Top 5</a></li>
+        </ul>
+    </nav>
+
+    <div class="marquee-strip">
+        〢Live from LA⁞AUTUMN•WINTER 2007 COUTURE⁞✧ VIP ACCESS✧⁞
+    </div>
+
+    <header class="hero">
+        <span class="season-pill">Velour &amp; Diamonds</span>
+        <p>
+            Statement corsets, chainmail mini-dresses, low-rise flared denim, and bold accessories—capturing the unapologetic glamour and street style of 2007.
+        </p>
+        <div class="hero-actions">
+            <button type="button" class="glossy-btn" onclick="triggerFlash()">SNAP PAPARAZZI FLASH</button>
+            <a href="#runway" class="outline-btn">Explore Lookbook ↓</a>
+        </div>
+    </header>
+
+    <section class="section-wrap" id="runway">
+        <div class="section-title">
+            <h2>2007 Runway Lookbook</h2>
+            <p>Select a category button below to view only that collection—Everyday Fashion, Dresses, or Accessories.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Lookbook categories">
+            <button type="button" class="filter-btn active" data-filter="all" onclick="filterLooks('all', this)">All Looks</button>
+            <button type="button" class="filter-btn" data-filter="everyday" onclick="filterLooks('everyday', this)">Everyday Fashion</button>
+            <button type="button" class="filter-btn" data-filter="dresses" onclick="filterLooks('dresses', this)">Dresses</button>
+            <button type="button" class="filter-btn" data-filter="accessories" onclick="filterLooks('accessories', this)">Accessories</button>
+        </div>
+
+        <div class="runway-grid" id="runwayGrid">
+            <article class="look-card" data-category="everyday">
+                <div class="look-visual">
+                    <span class="tag-pill">EVERYDAY</span>
+                    <img src="2000/8.jpg" alt="Low-rise flared blue jeans front and back view" />
+                </div>
+                <div class="look-info">
+                    <h3>Low-Rise Flared Denim</h3>
+                    <p>Contrast-stitched low-slung jeans with a wide leg flare—an everyday staple for casual daytime outfits.</p>
+                </div>
+            </article>
+
+            <article class="look-card" data-category="everyday">
+                <div class="look-visual">
+                    <span class="tag-pill">EVERYDAY</span>
+                    <img src="2000/17.jpg" alt="Black knee-high leather boots with silver buckles" />
+                </div>
+                <div class="look-info">
+                    <h3>Multi-Buckle Leather Boots</h3>
+                    <p>Tall black leather boots layered with silver hardware buckles to anchor everyday denim or mini skirts.</p>
+                </div>
+            </article>
+
+            <article class="look-card look-slot" data-category="everyday">
+                <div class="look-visual">
+                    <span class="tag-pill">SLOT · EVERYDAY</span>
+                    <img src="2000/30.jpg" alt="Placeholder card for additional everyday 2007 look" />
+                </div>
+                <div class="look-info">
+                    <h3>Everyday Look Slot (Add More)</h3>
+                    <p>Duplicate this card inside the everyday category whenever you want to add another daytime outfit.</p>
+                </div>
+            </article>
+
+            
+
+           
+            <article class="look-card" data-category="dresses">
+                <div class="look-visual">
+                    <span class="tag-pill">DRESSES</span>
+                    <img src="2000/15.jpg" alt="Silver draped chainmail halter mini dress with choker neckline" />
+                </div>
+                <div class="look-info">
+                    <h3>Draped Silver Chainmail Mini Dress</h3>
+                    <p>Liquid-metal cowl neckline and shimmering mesh drape designed to catch camera flash all night.</p>
+                </div>
+            </article>
+
+            <article class="look-card" data-category="dresses">
+                <div class="look-visual">
+                    <span class="tag-pill">DRESSES</span>
+                    <img src="2000/7.jpg" alt="Silver and charcoal sequin corset bodice" />
+                </div>
+                <div class="look-info">
+                    <h3>Sequin Corset Bodice Piece</h3>
+                    <p>Structured metallic sequin styling piece that pairs easily with mini skirts or statement evening bottoms.</p>
+                </div>
+            </article>
+
+            <article class="look-card look-slot" data-category="dresses">
+                <div class="look-visual">
+                    <span class="tag-pill">SLOT · DRESSES</span>
+                    <img src="2000/36.jpg" alt="Placeholder card for additional 2007 dress" />
+                </div>
+                <div class="look-info">
+                    <h3>Dress Slot (Add More Dresses)</h3>
+                    <p>Only appears when you click the Dresses button (or All Looks)—duplicate this card to add more dresses.</p>
+                </div>
+            </article>
+
+           
+            <article class="look-card" data-category="accessories">
+                <div class="look-visual">
+                    <span class="tag-pill">ACCESSORIES</span>
+                    <img src="2000/10.jpg" alt="Oversized rimless tinted shield sunglasses" />
+                </div>
+                <div class="look-info">
+                    <h3>Rimless Tinted Shield Shades</h3>
+                    <p>Wide wraparound lenses with sculpted side arms—the signature off-duty accessory of the era.</p>
+                </div>
+            </article>
+
+            <article class="look-card" data-category="accessories">
+                <div class="look-visual">
+                    <span class="tag-pill">ACCESSORIES</span>
+                    <img src="2000/19.jpg" alt="Ice-blue studded crescent shoulder bag with matching mini pouch" />
+                </div>
+                <div class="look-info">
+                    <h3>Studded Ice-Blue Crescent Bag</h3>
+                    <p>Slouchy pale-blue bag finished with silver studs, buckles, and a matching clip-on mini pouch.</p>
+                </div>
+            </article>
+
+            <article class="look-card look-slot" data-category="accessories">
+                <div class="look-visual">
+                    <span class="tag-pill">SLOT · ACCESSORIES</span>
+                    <img src="2000/29.jpg" alt="Placeholder card for additional 2007 accessory" />
+                </div>
+                <div class="look-info">
+                    <h3>Accessory Slot (Add More)</h3>
+                    <p>Only appears under Accessories (or All Looks)—duplicate this card to add more bags, shades, or jewelry.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section-wrap" id="chart">
+        <div class="section-title">
+            <h2>TRL Top 5 Trend Countdown</h2>
+            <p>The defining pieces and styling habits that ruled red carpets, music videos, and magazine covers in 2007.</p>
+        </div>
+
+        <div class="chart-box">
+            <div class="chart-row">
+                <div class="rank-num">#01</div>
+                <div class="chart-details">
+                    <h4>Metallic &amp; Sequin Eveningwear</h4>
+                    <span>High-shine silver mesh and sequin silhouettes built for flash photography and nightlife.</span>
+                </div>
+                <span class="vote-badge">ICONIC</span>
+            </div>
+
+            <div class="chart-row">
+                <div class="rank-num">#02</div>
+                <div class="chart-details">
+                    <h4>Wraparound Shield Sunglasses</h4>
+                    <span>Oversized rimless and tinted lenses that turned everyday errands into a runway moment.</span>
+                </div>
+                <span class="vote-badge">TRENDING</span>
+            </div>
+
+            <div class="chart-row">
+                <div class="rank-num">#03</div>
+                <div class="chart-details">
+                    <h4>Low-Rise Denim &amp; Studded Bags</h4>
+                    <span>Slouchy hardware bags and low-slung flares balancing polished glam with casual ease.</span>
+                </div>
+                <span class="vote-badge">ICONIC</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        ✶ 2007 POP COUTURE &amp; RUNWAY ARCHIVE [BUILT WITH HTML, CSS &amp; JS] ✶
+    </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetArchive — 2000s Web Museum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="2000smuseum.css" />
+  <script src="home.js" defer></script>
+  <script src="2000smuseum.js" defer></script>
+</head>
+<body class="museum-2000s-page">
+
+  <header class="navbar">
+    <a href="home.html" class="brand">NetArchive</a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="home.html#home">Home</a>
+      <a href="home.html#timeline">Timeline</a>
+      <a href="home.html#gallery">Gallery</a>
+      <a href="home.html#about">About</a>
+    </nav>
+
+    <div class="auth-buttons" id="authArea">
+      <button type="button" class="btn-outline" onclick="openAuth('Login')">Login</button>
+      <button type="button" class="btn-solid" onclick="openAuth('Register')">Register</button>
+    </div>
+  </header>
+
+  <main class="museum-stage">
+    <div class="museum-topbar">
+      <a href="home.html#gallery" class="museum-back">← Back to Gallery</a>
+      <span class="mono-tag">MUSEUM EXHIBIT · 2000S</span>
+    </div>
+
+    <article class="museum-exhibit" aria-labelledby="eraHeading">
+      <div class="museum-header">
+        <span class="museum-year-pill">2000 – 2009</span>
+        <h1 id="eraHeading" class="museum-big-title">2000s</h1>
+        <p class="museum-lead">
+          From early web portals and directories to broadband, personal profiles, and glossy Web 2.0 interfaces.
+        </p>
+      </div>
+
+      <div class="museum-grid">
+        <section class="museum-block">
+          <span class="mono-tag">01 / CONTEXT</span>
+          <h2>What Was Happening Back Then</h2>
+          <p>
+            Search portals gave way to faster connections, media embeds, and social profiles where people shared updates, photos, and custom pages.
+          </p>
+        </section>
+
+        <section class="museum-block">
+          <span class="mono-tag">02 / INTERFACE</span>
+          <h2>How Pages Were Built</h2>
+          <p>
+            Structured multi-column layouts evolved into rounded corners, subtle gradients, badges, and interactive widgets.
+          </p>
+        </section>
+
+        <section class="museum-block">
+          <span class="mono-tag">03 / ARTIFACT NOTE</span>
+          <h2>Why It Stands Out</h2>
+          <p>
+            The 2000s bridged static directories and participatory social spaces—setting up the habits of modern feeds and rich media.
+          </p>
+        </section>
+      </div>
+
+      <div class="museum-footer-bar">
+        <div class="museum-swatches" id="eraSwatches" aria-label="2000s web color swatches">
+          <button type="button" class="swatch-chip" data-hex="#2563EB" style="--chip:#2563EB;">#2563EB</button>
+          <button type="button" class="swatch-chip" data-hex="#38BDF8" style="--chip:#38BDF8;">#38BDF8</button>
+          <button type="button" class="swatch-chip" data-hex="#0F172A" style="--chip:#0F172A;">#0F172A</button>
+        </div>
+
+        <div class="museum-cta-group">
+          <a href="2002.html" class="btn-solid">Enter 2002 Era →</a>
+          <a href="2007.html" class="btn-outline">Enter 2007 Era →</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+</body>
+</html>

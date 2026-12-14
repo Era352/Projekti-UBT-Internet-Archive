@@ -32,6 +32,7 @@ header {
 
 nav {
     display: flex;
+	align-items: center;
     gap: 25px;
 }
 
@@ -97,4 +98,36 @@ nav a:hover {
     font-size: 17px;
     line-height: 1.8;
     max-width: 600px;
+}
+
+.dropdown {
+    position: relative;
+    padding: 8px 0;
+}
+
+.dropdown-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 200px;
+    background-color: var(--nineties-paper);
+    border: 1px solid var(--nineties-beige);
+    box-shadow: 4px 5px 0 rgba(52, 70, 83, 0.12);
+    z-index: 100;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: flex;
+}
+
+.dropdown-menu a {
+    padding: 10px 16px;
+    white-space: nowrap;
+}
+
+.dropdown-menu a:hover {
+    background-color: var(--nineties-blue);
+    text-decoration: none;
 }

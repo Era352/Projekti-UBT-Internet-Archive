@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROSE TOPIC // SUMMER 2013 ONLINE MAGAZINE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="2013.css" />
+  <script src="2013.js" defer></script>
+</head>
+<body>
+
+  
+  <div class="top-issue-strip">
+    <span>ROSE TOPIC DIGITAL</span>
+    <span>SUMMER ISSUE · 2013</span>
+    <span>BEAUTY · CELEB · TASTE &amp; SCENT</span>
+  </div>
+
+  
+  <header class="mag-masthead">
+    <div class="masthead-inner">
+      <p class="vol-line">VOL. 04 &nbsp;✦&nbsp; SUMMER LUXURY EDITION</p>
+      <h1 class="mag-title">Rose Topic</h1>
+      <nav class="mag-subnav" aria-label="Magazine sections">
+        <button type="button" class="subnav-link is-active" onclick="showIssueHome()">Issue Home</button>
+        <button type="button" class="subnav-link" onclick="openFullArticle(0)">01 · Beauty &amp; Katy</button>
+        <button type="button" class="subnav-link" onclick="openFullArticle(1)">02 · Scent Notes</button>
+        <button type="button" class="subnav-link" onclick="openFullArticle(2)">03 · Food Hype</button>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <main id="issueHomeView" class="mag-view is-active">
+    <section class="lead-spread">
+      <div class="lead-text">
+        <span class="kicker">SUMMER 2013 // BEAUTY &amp; POP CULTURE</span>
+        <h2>Sharp Wings, Defined Brows &amp; Katy’s Killer Queen Era</h2>
+        <p class="lead-deck">
+          From crisp liquid liner and sculpted brows to 2013’s biggest perfume drops and Cronut lines—hover any story card to peek at the excerpt, then click to read the full feature.
+        </p>
+        <button type="button" class="classic-read-btn" onclick="openFullArticle(0)">
+          Read Full Feature →
+        </button>
+      </div>
+      <div class="lead-photo-box">
+        <img src="2010/1.jpg" alt="Katy Perry in mint green with jeweled neckline in Summer 2013" onerror="this.style.display='none'" />
+        <div class="photo-fallback">ROSE TOPIC · SUMMER ’13</div>
+      </div>
+    </section>
+
+    
+    <section class="articles-band">
+      <div class="band-header">
+        <span>SUMMER FEATURES</span>
+        <h2>Three Clickable Stories</h2>
+      </div>
+
+      <div class="story-cards-row">
+       
+        <article class="ig-mag-card" onclick="openFullArticle(0)">
+          <div class="ig-top-bar">
+            <span class="ig-handle">@rosetopic · 2013</span>
+            <span class="ig-heart">♡</span>
+          </div>
+          <div class="ig-square-photo">
+            <img src="2010/5.jpg" alt="2013 shimmery eye makeup, glossy lips, and defined brows" onerror="this.style.display='none'" />
+            <div class="photo-fallback">01 · BEAUTY &amp; CELEB</div>
+            <div class="hover-snippet-overlay">
+              <p>“Defined brows, frosty shimmer lids, glossy lips, and Katy Perry’s bold 2013 beauty moments set the tone all summer long...”</p>
+            </div>
+          </div>
+          <div class="ig-caption-block">
+            <span class="story-kicker">MAKEUP &amp; CELEB SPOTLIGHT</span>
+            <h3>2013 Makeup &amp; Katy Perry’s Era</h3>
+            <span class="open-story-hint">Click for full article →</span>
+          </div>
+        </article>
+
+        
+        <article class="ig-mag-card" onclick="openFullArticle(1)">
+          <div class="ig-top-bar">
+            <span class="ig-handle">@rosetopic · 2013</span>
+            <span class="ig-heart">♡</span>
+          </div>
+          <div class="ig-square-photo">
+            <img src="2010/2.jpg" alt="Giorgio Armani Si perfume bottle with dark cap" onerror="this.style.display='none'" />
+            <div class="photo-fallback">02 · PERFUME 2013</div>
+            <div class="hover-snippet-overlay">
+              <p>“From warm amber-floral launches like Armani Sì to celebrity staples, 2013 fragrances leaned chic, sweet, and memorable...”</p>
+            </div>
+          </div>
+          <div class="ig-caption-block">
+            <span class="story-kicker">FRAGRANCE COUNTER</span>
+            <h3>The Scents Everyone Wore in 2013</h3>
+            <span class="open-story-hint">Click for full article →</span>
+          </div>
+        </article>
+
+       
+        <article class="ig-mag-card" onclick="openFullArticle(2)">
+          <div class="ig-top-bar">
+            <span class="ig-handle">@rosetopic · 2013</span>
+            <span class="ig-heart">♡</span>
+          </div>
+          <div class="ig-square-photo">
+            <img src="2010/4.jpg" alt="Berry-glazed layered pastry donut with flaky croissant texture" onerror="this.style.display='none'" />
+            <div class="photo-fallback">03 · FOOD TREND</div>
+            <div class="hover-snippet-overlay">
+              <p>“Flaky croissant layers met sweet glaze in the 2013 pastry craze—turning bakery lines and food feeds into a whole event...”</p>
+            </div>
+          </div>
+          <div class="ig-caption-block">
+            <span class="story-kicker">THE TASTE EDIT</span>
+            <h3>Cronuts &amp; 2013’s Biggest Food Hype</h3>
+            <span class="open-story-hint">Click for full article →</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  
+  <article id="fullArticleView" class="mag-view article-page-wrap">
+    <div class="article-page-toolbar">
+      <button type="button" class="back-issue-btn" onclick="showIssueHome()">← Back to Summer Issue</button>
+      <span class="article-page-kicker" id="articleKicker">MAKEUP &amp; CELEB SPOTLIGHT</span>
+    </div>
+
+    <header class="article-page-header">
+      <h2 id="articleHeadline">2013 Makeup &amp; Katy Perry’s Era</h2>
+      <p class="article-credits" id="articleCredits">By Rose Topic Beauty Desk · Summer 2013 · Full Feature</p>
+    </header>
+
+    <div class="article-hero-banner">
+      <img id="articleHeroImg" src="2010/5.jpg" alt="2013 shimmery eye makeup, glossy lips, and defined brows" onerror="this.style.display='none'" />
+    </div>
+
+    <div class="article-columns-body" id="articleFullBody"></div>
+
+    <div class="article-page-footer-nav">
+      <button type="button" class="classic-read-btn" id="nextArticleBtn" onclick="openNextArticle()">
+        Next Feature Article →
+      </button>
+    </div>
+  </article>
+
+  <footer class="mag-footer">
+    <span>ROSE TOPIC MAGAZINE · 2013 ARCHIVE</span>
+    <span>SUMMER LUXURY EDITION</span>
+  </footer>
+
+</body>
+</html>
